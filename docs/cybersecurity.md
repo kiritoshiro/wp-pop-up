@@ -20,7 +20,7 @@ A green gate means every scanner ran to completion and reported nothing it block
 - **CodeQL** (`codeql.yml`): JavaScript.
 - **WordPress checks** (`wordpress-checks.yml`):
   - WordPress [Plugin Check](https://github.com/WordPress/plugin-check-action) in a throwaway WordPress (wp-env): general, security, performance and accessibility. Errors fail; warnings are annotations. `plugin_repo` is left out because the plugin is self-hosted and has its own updater. The slug `wp-pop-up` is the text domain.
-  - Playground smoke test (`.github/playground/smoke.py`) on the oldest supported pair (PHP 8.0, WordPress 6.4) and the newest (PHP 8.4, latest WordPress). It activates the plugin, shows the pop-up on all pages, checks that a page loads its script, style and settings, logs in, and loads the front end, the preview and every wp-admin menu page (including Settings → Pop-up). It fails on activation errors, non-200 pages, PHP errors on a page, and any PHP error, warning, notice or deprecation from this plugin in `debug.log`. Settings: `.github/playground/config.json`.
+  - Playground smoke test (`.github/playground/smoke.py`) on the oldest supported WordPress (6.4) and the latest one, both with PHP 8.4. It activates the plugin, shows the pop-up on all pages, checks that a page loads its script, style and settings, logs in, and loads the front end, the preview and every wp-admin menu page (including Settings → Pop-up). It fails on activation errors, non-200 pages, PHP errors on a page, and any PHP error, warning, notice or deprecation from this plugin in `debug.log`. Settings: `.github/playground/config.json`.
 
 ## Not in the gate
 

@@ -5,7 +5,7 @@
  * Description:       Iššokantis langas su paveikslėliu (pvz., kampanijos reklama): paveikslėlis, nuoroda, puslapiai, rodymo dažnumas, delsa, rodymo laikotarpis ir įrenginiai nustatomi Nustatymai → Pop-up.
  * Version:           1.0.1
  * Requires at least: 6.4
- * Requires PHP:      8.0
+ * Requires PHP:      8.4
  * Update URI:        https://github.com/kiritoshiro/wp-pop-up
  * Author:            adventistai
  * Author URI:        https://adventistai.lt/

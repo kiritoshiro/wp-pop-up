@@ -47,7 +47,7 @@ jobs:
       # newest one.
       matrix:
         include:
-          - php: '8.0'
+          - php: '8.4'
             wp: '6.4'
           - php: '8.4'
             wp: latest

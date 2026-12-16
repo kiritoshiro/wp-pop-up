@@ -3,7 +3,7 @@ Contributors: adventistai
 Tags: popup, banner, modal, image, campaign
 Requires at least: 6.4
 Tested up to: 7.1
-Requires PHP: 8.0
+Requires PHP: 8.4
 Stable tag: 1.0.1
 License: GPLv2 or later
 

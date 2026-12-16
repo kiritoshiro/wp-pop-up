@@ -24,7 +24,7 @@ The front end loads only where the pop-up may appear. Dates, device and "already
 ## Requirements
 
 - WordPress 6.4 or newer
-- PHP 8.0 or newer
+- PHP 8.4 or newer
 
 ## Release updates
 

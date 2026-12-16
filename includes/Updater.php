@@ -96,7 +96,7 @@ final class Updater {
 			'package'      => $this->asset_api_url( $asset ),
 			'requires'     => '6.4',
 			'tested'       => '7.1',
-			'requires_php' => '8.0',
+			'requires_php' => '8.4',
 			'autoupdate'   => false,
 		];
 	}
@@ -143,7 +143,7 @@ final class Updater {
 			'homepage'      => self::REPOSITORY_URL,
 			'requires'      => '6.4',
 			'tested'        => '7.1',
-			'requires_php'  => '8.0',
+			'requires_php'  => '8.4',
 			'last_updated'  => (string) ( $release['published_at'] ?? '' ),
 			'download_link' => $this->asset_api_url( $asset ),
 			'sections'      => [
